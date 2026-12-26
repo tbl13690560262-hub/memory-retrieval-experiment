@@ -1,0 +1,68 @@
+{
+    "memories": {
+        "M01": "Alex prefers drinking tea in the morning.",
+        "M02": "Emma prefers drinking coffee in the morning.",
+        "M03": "Alex studies Python every evening",
+        "M04": "Emma studies C++ every evening.",
+        "M05": "Alex enjoys jogging at sunrise.",
+        "M06": "Emma enjoys swimming after work.",
+        "M07": "Alex plans to visit Japan next summer.",
+        "M08": "Emma plans to visit Italy next summer.",
+        "M09": "Alex is allergic to peanuts.",
+        "M10": "Emma is allergic to seafood.",
+        "M11": "Alex keeps important documents in a blue folder.",
+        "M12": "Emma keeps important documents in a red folder."
+    },
+    "dev_queries": [
+        {
+            "query": "What does Alex drink in the morning?",
+            "ground_truth": "M01"
+        },
+        {
+            "query": "What programming language does Emma study every evening?",
+            "ground_truth": "M04"
+        },
+        {
+            "query": "What physical activity does Alex enjoy at daybreak?",
+            "ground_truth": "M05"
+        },
+        {
+            "query": "Which country is Emma planning to travel to?",
+            "ground_truth": "M08"
+        },
+        {
+            "query": "Which food must Alex avoid because of an allergy?",
+            "ground_truth": "M09"
+        },
+        {
+            "query": "What color is Emma's folder for important documents?",
+            "ground_truth": "M12"
+        }
+    ],
+    "test_queries": [
+        {
+            "query": "What does Emma drink in the morning?",
+            "ground_truth": "M02"
+        },
+        {
+            "query": "What programming language does Alex study every evening?",
+            "ground_truth": "M03"
+        },
+        {
+            "query": "What physical activity does Emma enjoy after finishing her job?",
+            "ground_truth": "M06"
+        },
+        {
+            "query": "Which country is Alex planning to travel to?",
+            "ground_truth": "M07"
+        },
+        {
+            "query": "Which food must Emma avoid because of an allergy?",
+            "ground_truth": "M10"
+        },
+        {
+            "query": "What color is Alex's folder for important documents?",
+            "ground_truth": "M11"
+        }
+    ]
+}
